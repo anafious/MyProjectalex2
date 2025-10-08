@@ -1,0 +1,5 @@
+ID,name,contactPerson,email,phone,address,city,country,capabilities,status
+550e8400-e29b-41d4-a716-446655440001,"TechSupply Corp","John Smith","john.smith@techsupply.com","+1-555-0123","123 Tech Street","San Francisco","USA","IT Equipment, Software Licenses, Technical Services","Active"
+550e8400-e29b-41d4-a716-446655440002,"Global Materials Ltd","Sarah Johnson","sarah.j@globalmaterials.com","+44-20-7946-0958","45 Industrial Ave","London","UK","Raw Materials, Manufacturing Components, Logistics","Active"
+550e8400-e29b-41d4-a716-446655440003,"Office Solutions Inc","Mike Chen","mike.chen@officesolutions.com","+1-555-0456","789 Business Blvd","New York","USA","Office Supplies, Furniture, Facility Management","Active"
+550e8400-e29b-41d4-a716-446655440004,"European Services GmbH","Anna Mueller","a.mueller@euroservices.de","+49-30-12345678","Hauptstraße 100","Berlin","Germany","Consulting Services, Training, Maintenance","Active"

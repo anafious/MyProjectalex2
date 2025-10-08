@@ -1,0 +1,5 @@
+ID,contractNumber,title,description,supplier_ID,startDate,endDate,totalValue,currency_code,status
+550e8400-e29b-41d4-a716-446655440201,"PC-2024-001","IT Infrastructure Upgrade","Complete IT infrastructure upgrade including servers and networking","550e8400-e29b-41d4-a716-446655440001","2024-01-15","2024-12-31",250000.00,"USD","Active"
+550e8400-e29b-41d4-a716-446655440202,"PC-2024-002","Office Furniture Supply","Supply of ergonomic office furniture for new headquarters","550e8400-e29b-41d4-a716-446655440003","2024-02-01","2024-06-30",75000.00,"USD","Active"
+550e8400-e29b-41d4-a716-446655440203,"PC-2024-003","Manufacturing Materials","Raw materials for Q2-Q3 production cycle","550e8400-e29b-41d4-a716-446655440002","2024-04-01","2024-09-30",180000.00,"GBP","Active"
+550e8400-e29b-41d4-a716-446655440204,"PC-2024-004","Consulting Services","Digital transformation consulting services","550e8400-e29b-41d4-a716-446655440004","2024-03-01","2025-02-28",120000.00,"EUR","Draft"
